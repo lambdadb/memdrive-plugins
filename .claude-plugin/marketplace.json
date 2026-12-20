@@ -1,0 +1,15 @@
+{
+  "name": "memdrive-plugins",
+  "owner": {
+    "name": "Functional Systems Corp."
+  },
+  "plugins": [
+    {
+      "name": "memdrive",
+      "source": "./claude"
+    }
+  ],
+  "metadata": {
+    "description": "Connect Claude Code to a personal memdrive shared across AI apps."
+  }
+}

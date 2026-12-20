@@ -1,0 +1,18 @@
+{
+  "name": "memdrive",
+  "version": "1.0.0",
+  "description": "Save notes, search past decisions, and pick up a project in another AI app using the same personal drive.",
+  "author": {
+    "name": "Functional Systems Corp.",
+    "email": "support@memdrive.app",
+    "url": "https://memdrive.app"
+  },
+  "homepage": "https://memdrive.app",
+  "license": "MIT",
+  "keywords": ["memory", "notes", "search", "markdown"],
+  "icon": "./assets/icon.png",
+  "mcpServers": "./mcp.json",
+  "documentationUrl": "https://memdrive.app/connect/claude-code",
+  "privacyPolicyUrl": "https://memdrive.app/privacy",
+  "termsOfServiceUrl": "https://memdrive.app/terms"
+}

@@ -1,0 +1,18 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "memdrive",
+  "version": "1.0.0",
+  "description": "Save notes, search past decisions, and pick up a project in another AI app using the same personal drive.",
+  "author": {
+    "name": "Functional Systems Corp.",
+    "email": "support@memdrive.app"
+  },
+  "homepage": "https://memdrive.app",
+  "license": "MIT",
+  "keywords": [
+    "memory",
+    "notes",
+    "search",
+    "markdown"
+  ]
+}

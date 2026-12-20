@@ -1,0 +1,52 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "memdrive",
+  "version": "1.0.0",
+  "description": "Save notes, search past decisions, and pick up a project in another AI app using the same personal drive.",
+  "author": {
+    "name": "Functional Systems Corp.",
+    "email": "support@memdrive.app",
+    "url": "https://memdrive.app"
+  },
+  "homepage": "https://memdrive.app",
+  "license": "MIT",
+  "keywords": [
+    "memory",
+    "notes",
+    "search",
+    "markdown"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "memdrive",
+        "shortDescription": "Shared memory for your AI apps",
+        "longDescription": "Keep project notes, decisions, and preferences in text files you can open and edit. Save a decision in ChatGPT, then pick up the same project in Codex or another AI app connected to your drive. Search by meaning or exact wording and check the source file.\n\nWhen active, memdrive asks the AI app to read your profile and preferences and to record messages in your journal, even when you don't explicitly ask it to save them. Connected apps with write access can create, edit, move, and delete files. Other apps you connect can read the saved information. You can review your files and disconnect apps in the memdrive console.\n\nA memdrive account is required. New users need an invitation code to sign up. The drive currently supports text files, including Markdown.",
+        "developerName": "Functional Systems Corp.",
+        "category": "Productivity",
+        "capabilities": [
+          "Search notes",
+          "Read files",
+          "List files and folders",
+          "Create and edit files",
+          "Move and delete files"
+        ],
+        "websiteURL": "https://memdrive.app",
+        "supportURL": "https://memdrive.app/connect/chatgpt",
+        "privacyPolicyURL": "https://memdrive.app/privacy",
+        "termsOfServiceURL": "https://memdrive.app/terms",
+        "defaultPrompt": [
+          "Save a note in memdrive that says “My first note” and read it back to me.",
+          "What decisions did I save about my current project? Link to the notes you used.",
+          "Show me the folders in my memdrive and how many files each one contains."
+        ],
+        "brandColor": "#D98E00",
+        "brandColorDark": "#FFC21A",
+        "logo": "./assets/icon.png",
+        "logoDark": "./assets/icon-dark.png",
+        "composerIcon": "./assets/icon.png",
+        "composerIconDark": "./assets/icon-dark.png"
+      }
+    }
+  }
+}

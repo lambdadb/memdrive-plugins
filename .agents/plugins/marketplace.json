@@ -1,0 +1,12 @@
+{
+  "name": "memdrive-plugins",
+  "interface": { "displayName": "memdrive" },
+  "plugins": [
+    {
+      "name": "memdrive",
+      "source": { "source": "local", "path": "./openai" },
+      "policy": { "installation": "AVAILABLE", "authentication": "ON_USE" },
+      "category": "Productivity"
+    }
+  ]
+}

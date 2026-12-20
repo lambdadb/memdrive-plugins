@@ -1,0 +1,13 @@
+{
+  "name": "memdrive-plugins",
+  "owner": {
+    "name": "Functional Systems Corp."
+  },
+  "plugins": [
+    {
+      "name": "memdrive",
+      "source": "grok",
+      "logo": "assets/icon.png"
+    }
+  ]
+}
