@@ -55,7 +55,7 @@ OpenAI and Grok Build use Agent Plugins 1.0.0. Each client discovers `mcp.json` 
 
 ## MCP Registry metadata
 
-[`server.json`](server.json) describes the hosted memdrive server for the [MCP Registry](https://modelcontextprotocol.io/registry/about). Validate the metadata locally with `mcp-publisher validate`. Before publishing, check that `version` matches the hosted server's `serverInfo.version`. Each plugin has its own version.
+[`server.json`](server.json) describes the hosted memdrive server for the [MCP Registry](https://modelcontextprotocol.io/registry/about). Validate the metadata with `mcp-publisher validate`. Before publishing, check that `version` matches the hosted server's `serverInfo.version`. Each plugin has its own version.
 
 ## License and trademarks
 
