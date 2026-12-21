@@ -1,0 +1,19 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "memdrive",
+  "displayName": "memdrive",
+  "version": "1.0.0",
+  "description": "Save notes and project decisions to your personal drive in Antigravity and find them later in another conversation or a connected AI app.",
+  "author": {
+    "name": "Functional Systems Corp.",
+    "email": "support@memdrive.app"
+  },
+  "homepage": "https://memdrive.app",
+  "repository": "https://github.com/lambdadb/memdrive-plugins",
+  "license": "MIT",
+  "logo": "assets/icon.png",
+  "suggestedPrompts": [
+    "Save a note called Birch release plan in memdrive with the text ‘Birch will roll out on Tuesday to three teams.’ Then read it back.",
+    "Find recent project decisions in memdrive and show me the file paths."
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.lambdadb/memdrive",
+  "title": "memdrive",
+  "description": "Save, read, and search files on the same personal drive from connected AI apps.",
+  "websiteUrl": "https://memdrive.app",
+  "version": "0.7.2",
+  "icons": [
+    {
+      "src": "https://mcp.memdrive.app/icon.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.memdrive.app/mcp"
+    }
+  ]
+}

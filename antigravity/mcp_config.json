@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "memdrive": {
+      "serverUrl": "https://mcp.memdrive.app/mcp"
+    }
+  }
+}

@@ -5,8 +5,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 SHARED_FILES = {
-    "LICENSE": ("openai", "claude", "grok"),
-    "assets/icon.png": ("openai", "claude", "grok"),
+    "LICENSE": ("openai", "claude", "grok", "perplexity", "antigravity"),
+    "assets/icon.png": ("openai", "claude", "grok", "perplexity", "antigravity"),
     "assets/icon-dark.png": ("openai",),
 }
 
