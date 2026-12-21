@@ -8,6 +8,7 @@ Each plugin connects an AI app to the same personal drive. For sign-in help, exa
 | Claude and Claude Code | [Get started](claude/README.md) | [Manifest](claude/.claude-plugin/plugin.json) · [MCP](claude/mcp.json) | [Claude Code](.claude-plugin/marketplace.json) |
 | Grok Build | [Get started](grok/README.md) | [Manifest](grok/plugin.json) · [MCP](grok/mcp.json) | [Grok Build](.cursor-plugin/marketplace.json) |
 | Perplexity Computer | [Get started](perplexity/README.md) | [Manifest](perplexity/plugin.json) · [MCP](perplexity/mcp.json) | [GitHub folder import](perplexity/README.md#connect-your-drive) |
+| Google Antigravity | [Get started](antigravity/README.md) | [Manifest](antigravity/plugin.json) · [MCP](antigravity/mcp_config.json) | [GitHub folder install](antigravity/README.md#connect-your-drive) |
 
 ## Test a local package
 
@@ -40,6 +41,15 @@ claude plugin validate --strict --profile directory ./claude
 
 If your workspace allows [local plugin imports](https://docs.grok.com/build/agents-window/plugins#test-plugins-locally), copy the contents of `grok/` into `~/.cursor/plugins/local/memdrive/`. Both JSON files should sit directly inside `memdrive/`. Restart the editor, open **Customize → MCPs**, and sign in to memdrive.
 
+### Google Antigravity
+
+From a clone of this repository, validate and install the local package with the Antigravity CLI.
+
+```sh
+agy plugin validate --strict ./antigravity
+agy plugin install ./antigravity
+```
+
 ### Verify the connection
 
 Use the first prompt in the relevant user guide. Check that the app creates a new file and reads back the exact text in the same conversation. Start a fresh chat and use the follow-up prompt to find the file again. To check cross-app access, use another client connected to the same account.
@@ -52,6 +62,7 @@ OpenAI and Grok Build use Agent Plugins 1.0.0. Each client discovers `mcp.json` 
 - **Claude** uses `.claude-plugin/plugin.json` to reference [its icon](claude/assets/icon.png) and HTTP server configuration. Preserve hidden directories when copying the package or the catalogs. In macOS Finder, press **Command + Shift + .** to show them.
 - **Grok Build** reads the [icon](grok/assets/icon.png) path from its marketplace catalog.
 - **Perplexity Computer** imports `perplexity/` from GitHub and reads `mcp.json` beside `plugin.json`. The package includes the [memdrive icon](perplexity/assets/icon.png).
+- **Google Antigravity** reads `mcp_config.json` beside its native `plugin.json`, which references the [memdrive icon](antigravity/assets/icon.png).
 
 ## MCP Registry metadata
 
