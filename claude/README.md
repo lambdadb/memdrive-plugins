@@ -1,6 +1,6 @@
 # memdrive for Claude
 
-Keep a record of what you decided and why. Save a note while planning in Claude, then ask Claude Code to find it when you return to the project. You can read the original file even if you’ve forgotten which chat it came from.
+Keep project decisions on your personal Markdown drive. Save a note while planning in Claude, then ask Claude Code to find it when you return to the project. You can read the original file even if you’ve forgotten which chat it came from.
 
 ## Connect your drive
 
@@ -16,10 +16,12 @@ In a new conversation or Claude Code session connected to the same drive, ask Cl
 
 > How did we decide to format dates in Kestrel exports, and why? Find the note in memdrive and quote it.
 
-## What Claude can access
+## What your connected apps can access
 
-Claude sends searches and the text you save to memdrive. When active, memdrive also asks Claude to read your profile and preferences and record messages in your journal, even without a separate save request. Other apps connected to the same drive can read those files. Write access lets Claude create, edit, move, and delete files.
+By default, your AI app uses memdrive when you ask it to. You can choose to set up long-term memory in apps that support it. With that setting, the app can look up context and save facts, preferences, decisions, and plans you share, without a separate save request each time.
 
-[Review your files](https://app.memdrive.app/console) or open [Connected AI](https://app.memdrive.app/console/connections) and select **Disconnect** next to the connection you want to remove. Your files stay in memdrive.
+Connected apps can read your drive and receive the file content they retrieve. Apps with write access can create, edit, move, and delete files. If you send a message to the memdrive team through an app, your other connected apps can read that message and any reply.
 
-[Support](mailto:support@memdrive.app) · [Privacy](https://memdrive.app/privacy) · [Terms](https://memdrive.app/terms)
+[Review your files](https://app.memdrive.app/console) or open [Connected AI](https://app.memdrive.app/console/connections) and select **Disconnect** next to the app. This revokes that app's access and leaves your files in memdrive.
+
+[Support](https://memdrive.app/support) · [Privacy](https://memdrive.app/privacy) · [Terms](https://memdrive.app/terms)

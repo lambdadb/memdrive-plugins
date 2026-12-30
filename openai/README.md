@@ -1,6 +1,6 @@
 # memdrive for ChatGPT and Codex
 
-Save a product decision in ChatGPT and ask Codex to use it when you start coding. Both apps can open the same note, so you can check the original wording without tracking down an old conversation.
+Save a product decision to your personal Markdown drive in ChatGPT and ask Codex to use it when you start coding. Both apps can open the same note, so you can check the original wording without tracking down an old conversation.
 
 ## Connect your drive
 
@@ -18,10 +18,12 @@ Then pick up the decision in Codex or a new ChatGPT conversation.
 
 > Find the Kestrel checkout decision in memdrive. Show me the source note and suggest two tests for the guest checkout flow.
 
-## What gets saved
+## What your connected apps can access
 
-When memdrive is active, it asks the app to read your profile and preferences and record messages in your journal, even when you haven’t asked it to save a note. Apps connected to the same drive can read those files. Write access allows an app to create, edit, move, and delete files.
+By default, your AI app uses memdrive when you ask it to. You can choose to set up long-term memory in apps that support it. With that setting, the app can look up context and save facts, preferences, decisions, and plans you share, without a separate save request each time.
 
-[Review your files](https://app.memdrive.app/console) or open [Connected AI](https://app.memdrive.app/console/connections) and select **Disconnect** next to an app. Disconnecting leaves your files in memdrive.
+Connected apps can read your drive and receive the file content they retrieve. Apps with write access can create, edit, move, and delete files. If you send a message to the memdrive team through an app, your other connected apps can read that message and any reply.
 
-[Support](mailto:support@memdrive.app) · [Privacy](https://memdrive.app/privacy) · [Terms](https://memdrive.app/terms)
+[Review your files](https://app.memdrive.app/console) or open [Connected AI](https://app.memdrive.app/console/connections) and select **Disconnect** next to the app. This revokes that app's access and leaves your files in memdrive.
+
+[Support](https://memdrive.app/support) · [Privacy](https://memdrive.app/privacy) · [Terms](https://memdrive.app/terms)

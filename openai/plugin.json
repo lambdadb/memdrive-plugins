@@ -21,7 +21,7 @@
       "interface": {
         "displayName": "memdrive",
         "shortDescription": "Shared memory for your AI apps",
-        "longDescription": "Keep project notes, decisions, and preferences in text files you can open and edit. Save a decision in ChatGPT, then pick up the same project in Codex or another AI app connected to your drive. Search by meaning or exact wording and check the source file.\n\nWhen active, memdrive asks the AI app to read your profile and preferences and to record messages in your journal, even when you don't explicitly ask it to save them. Connected apps with write access can create, edit, move, and delete files. Other apps you connect can read the saved information. You can review your files and disconnect apps in the memdrive console.\n\nA memdrive account is required. New users need an invitation code to sign up. The drive currently supports text files, including Markdown.",
+        "longDescription": "Save project notes and decisions to your personal Markdown drive. Save a decision in ChatGPT, then find it in Codex or another AI app connected to the same drive. Search by meaning or exact wording and check the source file.\n\nBy default, your AI app uses memdrive when you ask it to. If you choose to set up long-term memory, the app can look up context and save facts, preferences, decisions, and plans you share without a separate save request each time.\n\nConnected apps can read your drive. Apps with write access can create, edit, move, and delete files. Other connected apps can read messages you send to the memdrive team through an app and any replies. You can review your files and disconnect apps in the memdrive console. Disconnecting keeps your files in memdrive.\n\nA memdrive account is required. New users need an invitation code to sign up. The drive supports text files, including Markdown.",
         "developerName": "Functional Systems Corp.",
         "category": "Productivity",
         "capabilities": [
@@ -32,7 +32,7 @@
           "Move and delete files"
         ],
         "websiteURL": "https://memdrive.app",
-        "supportURL": "https://memdrive.app/connect/chatgpt",
+        "supportURL": "https://memdrive.app/support",
         "privacyPolicyURL": "https://memdrive.app/privacy",
         "termsOfServiceURL": "https://memdrive.app/terms",
         "defaultPrompt": [
