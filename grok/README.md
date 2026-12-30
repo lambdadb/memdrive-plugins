@@ -1,6 +1,6 @@
 # memdrive for Grok Build
 
-Keep bug reports and project notes on your personal drive. If you remember only a ticket number, Grok Build can find the exact line you saved and show you the file it came from.
+Keep bug reports and project notes on your personal Markdown drive. If you remember only a ticket number, ask Grok Build to find the exact line and show you the file it came from. Other AI apps connected to the same account can find the same note.
 
 ## Connect your drive
 
@@ -16,10 +16,12 @@ When you return to the issue, try this in a new chat.
 
 > Search memdrive for the exact text “KT-417”. Quote the matching line, name the file, and suggest how I can reproduce the bug.
 
-## What Grok Build can access
+## What your connected apps can access
 
-When memdrive is active, it asks Grok Build to read your profile and preferences and record messages in your journal, even when you haven’t asked it to save a note. Apps connected to the same drive can read those files. Write access lets Grok Build create, edit, move, and delete files.
+By default, your AI app uses memdrive when you ask it to. You can choose to set up long-term memory in apps that support it. With that setting, the app can look up context and save facts, preferences, decisions, and plans you share, without a separate save request each time.
 
-[Review your files](https://app.memdrive.app/console) or open [Connected AI](https://app.memdrive.app/console/connections) and select **Disconnect** next to Grok Build. Your files stay in memdrive.
+Connected apps can read your drive and receive the file content they retrieve. Apps with write access can create, edit, move, and delete files. If you send a message to the memdrive team through an app, your other connected apps can read that message and any reply.
 
-[Support](mailto:support@memdrive.app) · [Privacy](https://memdrive.app/privacy) · [Terms](https://memdrive.app/terms)
+[Review your files](https://app.memdrive.app/console) or open [Connected AI](https://app.memdrive.app/console/connections) and select **Disconnect** next to the app. This revokes that app's access and leaves your files in memdrive.
+
+[Support](https://memdrive.app/support) · [Privacy](https://memdrive.app/privacy) · [Terms](https://memdrive.app/terms)

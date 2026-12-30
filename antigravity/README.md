@@ -1,6 +1,6 @@
 # memdrive for Google Antigravity
 
-Save notes and project decisions to your personal drive. Find them later in a new Antigravity conversation or from another AI app connected to the same memdrive account.
+Save notes and project decisions to your personal Markdown drive. Find them later in a new Antigravity conversation or from another AI app connected to the same memdrive account.
 
 ## Connect your drive
 
@@ -23,10 +23,12 @@ Start a new Antigravity conversation and try this prompt.
 
 > Search memdrive for “Birch release plan”. Open the note, tell me how many teams are in the rollout, and show me the file path.
 
-## What Antigravity can access
+## What your connected apps can access
 
-Depending on the server version and your standing instructions, memdrive may ask Antigravity to read your profile and preferences and record messages in your journal even without a separate save request. Apps connected to the same drive can read those files. Write access lets Antigravity create, edit, move, and delete files. Files retrieved for a conversation are shared with Antigravity.
+By default, your AI app uses memdrive when you ask it to. You can choose to set up long-term memory in apps that support it. With that setting, the app can look up context and save facts, preferences, decisions, and plans you share, without a separate save request each time.
 
-[Review your files](https://app.memdrive.app/console) or open [Connected AI](https://app.memdrive.app/console/connections) and select **Disconnect** next to the connection you authorized from Antigravity. This revokes its access and keeps your files in memdrive. To remove the plugin from Antigravity, run `agy plugin uninstall memdrive`.
+Connected apps can read your drive and receive the file content they retrieve. Apps with write access can create, edit, move, and delete files. If you send a message to the memdrive team through an app, your other connected apps can read that message and any reply.
 
-[Support](mailto:support@memdrive.app) · [Privacy](https://memdrive.app/privacy) · [Terms](https://memdrive.app/terms)
+[Review your files](https://app.memdrive.app/console) or open [Connected AI](https://app.memdrive.app/console/connections) and select **Disconnect** next to the app. This revokes that app's access and leaves your files in memdrive. To remove the plugin from Antigravity, run `agy plugin uninstall memdrive`.
+
+[Support](https://memdrive.app/support) · [Privacy](https://memdrive.app/privacy) · [Terms](https://memdrive.app/terms)
